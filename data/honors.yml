@@ -1,0 +1,19 @@
+fellowships:
+  - title: "Provost Fellowship"
+    organization: "University of Example"
+    date: "2025"
+
+  - title: "Summer Institute Training Program"
+    organization: "Health Sciences University"
+    date: "2024"
+
+awards:
+  - title: "Best Paper Award"
+    organization: "State Demographic Association"
+    amount: "$500"
+    date: "2022"
+
+  - title: "Outstanding Graduate Student Award"
+    organization: "Department of Demography, Research University"
+    amount: ""
+    date: "2020"

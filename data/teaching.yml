@@ -1,0 +1,13 @@
+- institution: "University of Example"
+  courses:
+    - course: "EPI 553 Principles of Statistical Inference II"
+      semesters: "Spring 2026"
+    - course: "EPI 501 Principles and Methods of Epidemiology I"
+      semesters: "Fall 2025, Fall 2024, Spring 2024"
+    - course: "HSPH 459 Alcohol, Society, & Health"
+      semesters: "Spring 2025"
+
+- institution: "Research University"
+  courses:
+    - course: "Quantitative Analysis for Public Policy"
+      semesters: "Spring 2020"

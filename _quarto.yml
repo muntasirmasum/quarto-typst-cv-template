@@ -1,0 +1,12 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Quarto + Typst Academic CV Template"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Template Guide"
+        href: guide.qmd

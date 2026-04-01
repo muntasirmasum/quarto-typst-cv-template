@@ -1,0 +1,34 @@
+invited:
+  - authors: "Doe, J., Smith, A., Berner, B., Author, Y., Sauer, J., & Haley, S."
+    title: "Prioritizing health policy: Local actions, statewide solutions"
+    venue: "American Public Health Association annual conference 2025, Washington, DC"
+    date: "2025"
+
+  - authors: "Author, Y."
+    title: "No Protective Effect of Moderate Drinking"
+    venue: "Aging Safety Prevention Coalition, Hempstead, NY"
+    date: "2025"
+
+conference:
+  - authors: "Author, Y."
+    title: "AI-Assisted Analysis in Graduate Education: Integrating Claude with RStudio for Teaching"
+    venue: "University AI Plus Symposium"
+    date: "2026"
+
+  - authors: "Author, Y."
+    title: "Predictive Modeling of Health Outcomes: A Comparative Analysis of Machine Learning Techniques"
+    venue: "Population Association of America (PAA), Washington, DC"
+    date: "2025"
+
+workshops:
+  - title: "AI/ML Workshop"
+    venue: "Population Association of America (PAA), Washington, DC"
+    date: "2025"
+
+  - title: "Grant Writing Bootcamp"
+    venue: "PAMT, State College, PA"
+    date: "2022"
+
+  - title: "Workshop in Formal Demography"
+    venue: "University of California, Berkeley, CA"
+    date: "2021"

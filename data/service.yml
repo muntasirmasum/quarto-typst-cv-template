@@ -1,0 +1,38 @@
+department_university:
+  - role: "Academic Review Committee (Chair)"
+    organization: "University of Example"
+    date: "2025"
+
+  - role: "Program Review Committee"
+    organization: "College of Health Sciences, University of Example"
+    date: "2024"
+
+mentoring:
+  - role: "Mentoring Program"
+    organization: "Professional Association"
+    date: "2024 -- 2025"
+    details: "Mentees: Student A, Student B"
+
+student_advising:
+  - "Student Name 1"
+  - "Student Name 2"
+  - "Student Name 3"
+
+reviewing:
+  - "American Journal of Preventive Medicine"
+  - "Drug and Alcohol Dependence"
+  - "Preventive Medicine"
+  - "Scientific Reports"
+
+abstract_reviewing:
+  - "IAPHS"
+  - "PAA"
+
+memberships:
+  - role: "Member"
+    organization: "Society for Epidemiologic Research (SER)"
+    date: "2023 -- Present"
+
+  - role: "Member"
+    organization: "Population Association of America (PAA)"
+    date: "2018 -- Present"

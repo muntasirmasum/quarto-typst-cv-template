@@ -1,0 +1,17 @@
+- institution: "Research University"
+  department: "Department of Public Health"
+  degree: "PhD, Epidemiology"
+  date: "2021"
+  details: |
+    Dissertation: "A Study of Population Health Outcomes and Social Determinants."
+    Committee: Jane Smith (Chair), John Doe, Mary Johnson.
+
+- institution: "Northern University"
+  department: "Hamilton, Canada"
+  degree: "MA, Sociology"
+  date: "2012"
+
+- institution: "National University"
+  department: "Dhaka, Bangladesh"
+  degree: "MSS, Sociology"
+  date: "2009"
